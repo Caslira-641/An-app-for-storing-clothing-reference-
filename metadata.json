@@ -1,0 +1,6 @@
+{
+  "name": "ThreadVault",
+  "description": "AI-powered clothing reference, garment archive, and fashion design library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ThreadVault</string>
+    <string name="brand_title">THREADVAULT</string>
+    <string name="brand_subtitle">Garment Archive &amp; Design Intelligence</string>
+    <string name="ai_firebase_notice">Sample analysis mode — Enable Firebase AI Logic in AI Studio to connect live Gemini Vision &amp; Search.</string>
+    <string name="nav_dashboard">Archive</string>
+    <string name="nav_references">All Refs</string>
+    <string name="nav_garments">Garments</string>
+    <string name="nav_design_library">Design</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_collections">Collections</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_ai_search">AI Search</string>
+    <string name="nav_settings">Settings</string>
+</resources>
